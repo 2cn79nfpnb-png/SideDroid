@@ -154,7 +154,7 @@ public class StoreFragment extends Fragment {
                 }
             }, app.size);
             LogStore.append("[store] downloaded " + ipa.getAbsolutePath());
-            return Installer.run(ipa, app.bundleId, msg -> setStatus(app.name + " · " + msg));
+            return Installer.run(ipa, app.bundleId, app.name, app.number, msg -> setStatus(app.name + " · " + msg));
         }, (ok, obj) -> {
             busy = false;
             String result = obj == null ? "没有返回" : Installer.describe(obj.toString());

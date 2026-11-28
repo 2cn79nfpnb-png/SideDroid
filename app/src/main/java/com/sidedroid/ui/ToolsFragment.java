@@ -22,6 +22,7 @@ public class ToolsFragment extends Fragment {
             {"PAIR", "配对", "端口扫描与配对文件"},
             {"CERT", "证书", "列出 / 吊销 / 导入 / 导出"},
             {"CAP", "权限", "App ID 能力开关"},
+            {"RESIGN", "续签", "一键重签，数据不丢"},
             {"JIT", "JIT 调试", "附加 debug proxy 开 JIT"},
             {"LOG", "日志", "Rust core 的实时输出"},
             {"SET", "设置", "Anisette、机器名、存储"},
@@ -59,6 +60,7 @@ public class ToolsFragment extends Fragment {
                     case "PAIR": SectionActivity.open(requireContext(), SectionActivity.SECTION_PAIR); break;
                     case "CERT": SectionActivity.open(requireContext(), SectionActivity.SECTION_CERTS); break;
                     case "CAP": SectionActivity.open(requireContext(), SectionActivity.SECTION_ENTITLEMENTS); break;
+                    case "RESIGN": SectionActivity.open(requireContext(), SectionActivity.SECTION_RESIGN); break;
                     case "JIT": SectionActivity.open(requireContext(), SectionActivity.SECTION_JIT); break;
                     case "LOG": SectionActivity.open(requireContext(), SectionActivity.SECTION_LOG); break;
                     case "SET": SectionActivity.open(requireContext(), SectionActivity.SECTION_SETTINGS); break;

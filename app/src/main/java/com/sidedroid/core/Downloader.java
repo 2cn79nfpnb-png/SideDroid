@@ -17,7 +17,7 @@ public final class Downloader {
     private Downloader() {}
 
     public static File target(String fileName, int number) {
-        File dir = Core.workDir("store");
+        File dir = Core.storeDir("store");
         String safe = fileName == null || fileName.isEmpty() ? "app.ipa" : fileName;
         return new File(dir, String.format("%02d-%s", number, safe));
     }

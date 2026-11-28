@@ -23,6 +23,7 @@ import com.sidedroid.core.AnisetteServers;
 import com.sidedroid.core.AppState;
 import com.sidedroid.core.Core;
 import com.sidedroid.core.DeviceDiscovery;
+import com.sidedroid.core.InstalledApps;
 import com.sidedroid.core.LogStore;
 import com.sidedroid.core.Native;
 import com.sidedroid.core.Prefs;
@@ -62,6 +63,8 @@ public class InstallFragment extends Fragment {
     private int usbDeviceId = -1;
 
     private File ipaFile;
+    private String ipaPathForRecord;
+    private String bundleForRecord;
     private final Runnable logListener = this::refreshLog;
 
     @Nullable
@@ -417,7 +420,7 @@ public class InstallFragment extends Fragment {
         Uri uri = data.getData();
         if (uri == null) return;
         try {
-            File target = new File(Core.workDir("ipa"), "picked.ipa");
+            File target = new File(Core.storeDir("ipa"), "picked.ipa");
             try (InputStream in = requireContext().getContentResolver().openInputStream(uri);
                  FileOutputStream out = new FileOutputStream(target)) {
                 if (in == null) throw new IOException("无法读取");
@@ -478,6 +481,8 @@ public class InstallFragment extends Fragment {
             Prefs.setDeviceIp(ipField.getText().toString().trim());
             Prefs.setPairingPort(parseInt(portField.getText().toString()));
             String bundle = new File(appPath).getName().replace(".app", "");
+            ipaPathForRecord = ipaFile.getAbsolutePath();
+            bundleForRecord = bundle;
             if ("usb".equals(Prefs.transportMode())) {
                 if (usbUdid.isEmpty()) {
                     return "{\"code\":7,\"error\":\"USB 模式还没选设备\"}";
@@ -486,9 +491,14 @@ public class InstallFragment extends Fragment {
             }
             return Native.installIpa(AppState.signSession(), Prefs.deviceIp(),
                     Prefs.pairingPort(), Prefs.pairingFile(), appPath, bundle);
-        }, (ok, obj) -> installResult.setText(ok
-                ? "已安装 " + obj.optString("summary", "")
-                : "装不上：" + obj.optString("error", "")));
+        }, (ok, obj) -> {
+            if (ok && bundleForRecord != null && ipaPathForRecord != null) {
+                InstalledApps.record(bundleForRecord, bundleForRecord, ipaPathForRecord, 0);
+            }
+            installResult.setText(ok
+                    ? "已安装 " + obj.optString("summary", "")
+                    : "装不上：" + obj.optString("error", ""));
+        });
     }
 
 }

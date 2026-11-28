@@ -25,6 +25,7 @@ public class SectionActivity extends AppCompatActivity {
     public static final String SECTION_SETTINGS = "settings";
     public static final String SECTION_ABOUT = "about";
     public static final String SECTION_LICENSE = "license";
+    public static final String SECTION_RESIGN = "resign";
 
     private static final String EXTRA = "section";
 
@@ -71,6 +72,10 @@ public class SectionActivity extends AppCompatActivity {
             case SECTION_SETTINGS:
                 fragment = new SettingsFragment();
                 title = "设置";
+                break;
+            case SECTION_RESIGN:
+                fragment = new ResignFragment();
+                title = "续签";
                 break;
             case SECTION_LICENSE:
                 fragment = DocFragment.create("PORTING.md", "移植说明");

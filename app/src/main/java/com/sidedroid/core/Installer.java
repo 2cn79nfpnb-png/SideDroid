@@ -55,7 +55,8 @@ public final class Installer {
     }
 
     /** Blocking; run on the Core worker. Returns a JSON envelope string. */
-    public static String run(File ipa, String bundleIdHint, Progress p) {
+    public static String run(File ipa, String bundleIdHint, String displayName, int number,
+                            Progress p) {
         if (ipa == null || !ipa.exists()) return envelope(2, "文件不存在", "").toString();
         if (p != null) p.step("签名中（这一步在手机里算，慢一点正常）…");
         if (!ensureSession(p)) return envelope(7, "没有签名会话", "").toString();
@@ -107,7 +108,8 @@ public final class Installer {
             if (d == null) {
                 return envelope(4, "USB 设备列表全是 null", "").toString();
             }
-            return Native.installUsb(d.optString("udid", ""), d.optInt("id", -1), appPath, bundle);
+            return recordIfOk(Native.installUsb(d.optString("udid", ""), d.optInt("id", -1),
+                    appPath, bundle), bundle, displayName, ipa, number);
         }
 
         String ip = Prefs.deviceIp();
@@ -118,7 +120,25 @@ public final class Installer {
         if (Prefs.pairingFile().isEmpty()) {
             return envelope(5, "还没有 RPPairing 文件：工具 → 配对 里导入一次", "").toString();
         }
-        return Native.installIpa(AppState.signSession(), ip, port, Prefs.pairingFile(), appPath, bundle);
+        return recordIfOk(Native.installIpa(AppState.signSession(), ip, port, Prefs.pairingFile(),
+                appPath, bundle), bundle, displayName, ipa, number);
+    }
+
+    /**
+     * A successful install is what makes a re-sign possible later, so remember the source
+     * IPA and the bundle id here rather than at each call site.
+     */
+    private static String recordIfOk(String raw, String bundle, String displayName, File ipa, int number) {
+        try {
+            JSONObject env = new JSONObject(raw);
+            if (env.optInt("code", 0) == 0) {
+                String name = displayName == null || displayName.isEmpty() ? bundle : displayName;
+                InstalledApps.record(bundle, name, ipa.getAbsolutePath(), number);
+                LogStore.append("[install] recorded " + bundle + " for re-sign");
+            }
+        } catch (Exception ignored) {
+        }
+        return raw;
     }
 
     /** Human one-liner for a finished envelope. */

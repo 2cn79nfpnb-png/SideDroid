@@ -46,6 +46,14 @@ public final class Core {
         return storageDir.getAbsolutePath();
     }
 
+    /** Persistent (not cache): re-sign needs the IPA weeks later, cache can be cleared. */
+    public static File storeDir(String name) {
+        File f = new File(appContext.getFilesDir(), name);
+        //noinspection ResultOfMethodCallIgnored
+        f.mkdirs();
+        return f;
+    }
+
     public static File workDir(String name) {
         File f = new File(appContext.getCacheDir(), name);
         //noinspection ResultOfMethodCallIgnored
