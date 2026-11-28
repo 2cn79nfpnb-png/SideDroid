@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="JIT"
+            android:textAppearance="@style/PageTitle" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="通过 com.apple.internal.dt.remote.debugproxy 发送 vAttach，进程拿到 CS_DEBUGGED 之后 JIT 才可用。连接必须一直开着。"
+            android:textAppearance="@style/CardBody" />
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="目标"
+                    android:textAppearance="@style/CardTitle" />
+
+                <EditText
+                    android:id="@+id/jitIp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:hint="iPhone 的 Wi-Fi IP"
+                    android:textColorHint="#6E6E76"
+                    android:textColor="@color/text_primary" />
+
+                <EditText
+                    android:id="@+id/jitPort"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="RPPairing 端口"
+                    android:inputType="number"
+                    android:textColorHint="#6E6E76"
+                    android:textColor="@color/text_primary" />
+
+                <EditText
+                    android:id="@+id/jitPid"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="要附加的进程 PID"
+                    android:inputType="number"
+                    android:textColorHint="#6E6E76"
+                    android:textColor="@color/text_primary" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/jitDiscoverButton"
+                    style="@style/SecondaryButton"
+                    android:text="在 Wi-Fi 中搜索 iPhone" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/jitAttachButton"
+                    style="@style/PrimaryButton"
+                    android:layout_marginTop="12dp"
+                    android:text="附加并开启 JIT" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/jitDetachButton"
+                    style="@style/SecondaryButton"
+                    android:text="断开（进程恢复普通状态）" />
+
+                <TextView
+                    android:id="@+id/jitStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:textSize="13sp"
+                    android:textColor="@color/text_secondary" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

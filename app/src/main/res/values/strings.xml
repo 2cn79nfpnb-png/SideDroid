@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SideDroid</string>
+    <string name="tab_account">账号</string>
+    <string name="tab_pair">配对</string>
+    <string name="tab_apps">应用</string>
+    <string name="tab_certs">证书</string>
+    <string name="tab_entitlements">权限</string>
+    <string name="tab_log">日志</string>
+    <string name="tab_settings">设置</string>
+    <string name="log_hint">日志会出现在这里</string>
+    <string name="clear_log">清空日志</string>
+    <string name="copy_log">复制日志</string>
+</resources>

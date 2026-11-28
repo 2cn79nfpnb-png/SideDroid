@@ -1,0 +1,1229 @@
+{
+ "name": "ipa_shop",
+ "identifier": "com.sidedroid.source.ipashop",
+ "subtitle": "62 个可自签的开源 IPA，内置离线清单",
+ "description": "SideDroid 内置来源：清单打包在 APK 里，直接点安装即可下载并签名。",
+ "iconURL": "",
+ "apps": [
+  {
+   "number": 1,
+   "name": "AltStore",
+   "bundleIdentifier": "com.rileytestut.AltStore",
+   "developerName": "altstoreio",
+   "repo": "altstoreio/AltStore",
+   "subtitle": "AltStore is an alternative app store for non-jailbroken iOS devices.",
+   "icon": "",
+   "category": "other",
+   "versions": [
+    {
+     "version": "2.3.1",
+     "date": "",
+     "downloadURL": "https://github.com/altstoreio/AltStore/releases/download/v2.3/AltStore_Classic_Notarized_2_3.ipa",
+     "size": 40616419,
+     "minOSVersion": "17.4",
+     "fileName": "AltStore_Classic_Notarized_2_3.ipa"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "name": "PakePlus",
+   "bundleIdentifier": "com.xiaoshen.pakeplus.ios",
+   "developerName": "Sjj1024",
+   "repo": "Sjj1024/PakePlus-iOS",
+   "subtitle": "Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minutes. 轻松将任意",
+   "icon": "",
+   "category": "other",
+   "versions": [
+    {
+     "version": "1.0",
+     "date": "",
+     "downloadURL": "https://github.com/Sjj1024/PakePlus-iOS/releases/download/PakePlus/PakePlus-0.0.1.ipa",
+     "size": 707136,
+     "minOSVersion": "15.6",
+     "fileName": "PakePlus-0.0.1.ipa"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "name": "Provenance",
+   "bundleIdentifier": "org.provenance-emu.provenance",
+   "developerName": "Provenance-Emu",
+   "repo": "Provenance-Emu/Provenance",
+   "subtitle": "iOS & tvOS multi-emulator frontend, supporting various Atari, Bandai, NEC, Nintendo, Sega, SNK and Sony consol",
+   "icon": "store/icons/03.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "3.3.0",
+     "date": "",
+     "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/3.3.0/Provenance-3.3.0-iOS.ipa",
+     "size": 1076407494,
+     "minOSVersion": "16.0",
+     "fileName": "Provenance-3.3.0-iOS.ipa"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "name": "Delta",
+   "bundleIdentifier": "com.rileytestut.Delta",
+   "developerName": "rileytestut",
+   "repo": "rileytestut/Delta",
+   "subtitle": "Delta is an all-in-one classic video game emulator for non-jailbroken iOS devices.",
+   "icon": "store/icons/04.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "1.6",
+     "date": "",
+     "downloadURL": "https://github.com/rileytestut/Delta/releases/download/v1.6/Delta_1_6.ipa",
+     "size": 87734964,
+     "minOSVersion": "14.0",
+     "fileName": "Delta_1_6.ipa"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "name": "Feather",
+   "bundleIdentifier": "thewonderofyou.Feather",
+   "developerName": "claration",
+   "repo": "claration/feather",
+   "subtitle": "Free on-device iOS/iPadOS application manager/installer, using certificates part of the Apple Developer Progra",
+   "icon": "store/icons/05.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "2.9.0",
+     "date": "",
+     "downloadURL": "https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
+     "size": 14241853,
+     "minOSVersion": "16.0",
+     "fileName": "Feather.ipa"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "name": "Husk",
+   "bundleIdentifier": "com.husk.app",
+   "developerName": "Leviidev",
+   "repo": "Leviidev/Husk",
+   "subtitle": "Run Android on iOS. Natively or Emulated.",
+   "icon": "store/icons/06.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "3.4",
+     "date": "",
+     "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.4/Husk.ipa",
+     "size": 142303569,
+     "minOSVersion": "15.5",
+     "fileName": "Husk.ipa"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "name": "Henge",
+   "bundleIdentifier": "com.henge.app",
+   "developerName": "Leviidev",
+   "repo": "Leviidev/Henge",
+   "subtitle": "Emulate macOS on iOS and iPadOS",
+   "icon": "store/icons/07.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "0.3.0",
+     "date": "",
+     "downloadURL": "https://github.com/Leviidev/Henge/releases/download/0.3/Henge.ipa",
+     "size": 9036911,
+     "minOSVersion": "17.0",
+     "fileName": "Henge.ipa"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "name": "SideInstaller",
+   "bundleIdentifier": "com.frizzlem.sideinstaller",
+   "developerName": "FrizzleM",
+   "repo": "FrizzleM/SideInstaller",
+   "subtitle": "An an app that installs Sidestore on iOS 27, fully on-device",
+   "icon": "store/icons/08.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "2.2.0",
+     "date": "",
+     "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.2.0/SideInstaller.ipa",
+     "size": 11642855,
+     "minOSVersion": "17.4",
+     "fileName": "SideInstaller.ipa"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "name": "MAME4iOS",
+   "bundleIdentifier": "com.example.mame4ios",
+   "developerName": "yoshisuga",
+   "repo": "yoshisuga/MAME4iOS",
+   "subtitle": "Multiple Arcade Machine Emulator for iOS, iPadOS, tvOS, macOS (Catalyst)",
+   "icon": "store/icons/09.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "2022.5",
+     "date": "",
+     "downloadURL": "https://github.com/yoshisuga/MAME4iOS/releases/download/2022.5/MAME4iOS-2022.5-139.ipa",
+     "size": 52332306,
+     "minOSVersion": "13.4",
+     "fileName": "MAME4iOS-2022.5-139.ipa"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "name": "Manic EMU",
+   "bundleIdentifier": "com.aoshuang.manicemu",
+   "developerName": "Manic-EMU",
+   "repo": "Manic-EMU/ManicEMU",
+   "subtitle": "Manic EMU is an all-in-one retro game emulator for iOS. It packs powerful features while keeping a clean, slee",
+   "icon": "store/icons/10.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "2.0.2",
+     "date": "",
+     "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.0.2/ManicEMU.v2.0.2.SideloadJIT.ipa",
+     "size": 293317769,
+     "minOSVersion": "15.0",
+     "fileName": "ManicEMU.v2.0.2.SideloadJIT.ipa"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "name": "TrollApps",
+   "bundleIdentifier": "org.resonance.store",
+   "developerName": "TheResonanceTeam",
+   "repo": "TheResonanceTeam/TrollApps",
+   "subtitle": "App Store alternative for TrollStore",
+   "icon": "store/icons/11.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "2.3",
+     "date": "",
+     "downloadURL": "https://github.com/TheResonanceTeam/TrollApps/releases/download/2.3/org.resonance.store_2.3_082724.ipa",
+     "size": 5549018,
+     "minOSVersion": "14.0",
+     "fileName": "org.resonance.store_2.3_082724.ipa"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "name": "DebToIPA",
+   "bundleIdentifier": "net.sourceloc.DebToIPA",
+   "developerName": "sourcelocation",
+   "repo": "sourcelocation/DebToIPA",
+   "subtitle": "Convert .deb apps to .ipa files, on iOS, locally",
+   "icon": "store/icons/12.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "1.0.2",
+     "date": "",
+     "downloadURL": "https://github.com/sourcelocation/DebToIPA/releases/download/1.1.1/DebToIPA-1.1.1.ipa",
+     "size": 1238055,
+     "minOSVersion": "15.0",
+     "fileName": "DebToIPA-1.1.1.ipa"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "name": "ModMyIPA",
+   "bundleIdentifier": "com.powen.ModMyIPA",
+   "developerName": "powenn",
+   "repo": "powenn/ModMyIPA",
+   "subtitle": "An app that modifies IPA files allows you to install the same app multiple times",
+   "icon": "store/icons/13.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "1.0",
+     "date": "",
+     "downloadURL": "https://github.com/powenn/ModMyIPA/releases/download/1.0.2/ModMyIPA-1.0.2.ipa",
+     "size": 2447058,
+     "minOSVersion": "14.0",
+     "fileName": "ModMyIPA-1.0.2.ipa"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "name": "iNDS",
+   "bundleIdentifier": "net.nerd.iNDS",
+   "developerName": "iNDS-Team",
+   "repo": "iNDS-Team/iNDS",
+   "subtitle": "Revival of the Nintendo DS emulator for iOS",
+   "icon": "store/icons/14.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "1.10.8",
+     "date": "",
+     "downloadURL": "https://github.com/iNDS-Team/iNDS/releases/download/v1.10.8/iNDS.ipa",
+     "size": 8553596,
+     "minOSVersion": "9.0",
+     "fileName": "iNDS.ipa"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "name": "XeniOS",
+   "bundleIdentifier": "com.xenios.jp",
+   "developerName": "xenios-jp",
+   "repo": "xenios-jp/XeniOS",
+   "subtitle": "The iOS and MacOS port of Xenia, the Xbox 360 Emulator Research project.",
+   "icon": "store/icons/15.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "2.3.3",
+     "date": "",
+     "downloadURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.3.3-build-11940/xenios_ios_iphone_ipad.ipa",
+     "size": 49667563,
+     "minOSVersion": "26.0",
+     "fileName": "xenios_ios_iphone_ipad.ipa"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "name": "Pocket8",
+   "bundleIdentifier": "com.jevon.pocket8",
+   "developerName": "jevonlipsey",
+   "repo": "jevonlipsey/pico-ios",
+   "subtitle": "An iOS Native Emulator for the PICO-8 fantasy console. Free and Open Source. Experimental Alpha available for ",
+   "icon": "store/icons/16.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "1.6.2",
+     "date": "",
+     "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.6.2/pocket8.ipa",
+     "size": 19479747,
+     "minOSVersion": "15.0",
+     "fileName": "pocket8.ipa"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "name": "Songloft",
+   "bundleIdentifier": "com.songloft.songloftFlutter",
+   "developerName": "songloft-org",
+   "repo": "songloft-org/songloft-player-flutter",
+   "subtitle": "🎵 插件化、无广告的免费音乐播放器 flutter 版本",
+   "icon": "store/icons/17.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "2.13.13",
+     "date": "",
+     "downloadURL": "https://github.com/songloft-org/songloft-player-flutter/releases/download/v2.13.13/songloft-ios-nosign.ipa",
+     "size": 31599980,
+     "minOSVersion": "13.0",
+     "fileName": "songloft-ios-nosign.ipa"
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "name": "WQGuard",
+   "bundleIdentifier": "com.wqguard.app",
+   "developerName": "Kianuni",
+   "repo": "Kianuni/WQGuard",
+   "subtitle": "🛡️ 面向 iOS 26.2+/27.x 的 100% 只读开源沙盒越权检测、侧载 IPA 审查与固件 CVE 防护工具 | 100% Read-Only iOS Sandbox Escape Scanner, IPA ",
+   "icon": "store/icons/18.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "1.3.6",
+     "date": "",
+     "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.6/WQGuard_v1.3.6.ipa",
+     "size": 2788591,
+     "minOSVersion": "16.0",
+     "fileName": "WQGuard_v1.3.6.ipa"
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "name": "OpenStarbound",
+   "bundleIdentifier": "com.devoflife.osbm.ios",
+   "developerName": "RohanBhattacharyya",
+   "repo": "RohanBhattacharyya/oSBM",
+   "subtitle": "An OpenStarbound port to mobile devices.",
+   "icon": "store/icons/19.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "1.1",
+     "date": "",
+     "downloadURL": "https://github.com/RohanBhattacharyya/oSBM/releases/download/v1.1/oSBM-1.1-ios.ipa",
+     "size": 22772894,
+     "minOSVersion": "17.5",
+     "fileName": "oSBM-1.1-ios.ipa"
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "name": "AltLoad",
+   "bundleIdentifier": "com.mirazbakis.altload",
+   "developerName": "mirazbakis",
+   "repo": "mirazbakis/AltLoad",
+   "subtitle": "AltLoad is a tool that installs AltStore and SideStore completely on-device.",
+   "icon": "",
+   "category": "other",
+   "versions": [
+    {
+     "version": "1.8.0",
+     "date": "",
+     "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.8.0/AltLoad.ipa",
+     "size": 12739509,
+     "minOSVersion": "18.0",
+     "fileName": "AltLoad.ipa"
+    }
+   ]
+  },
+  {
+   "number": 21,
+   "name": "App Installer",
+   "bundleIdentifier": "com.lbastudios.App-Installer",
+   "developerName": "snowfrz",
+   "repo": "snowfrz/App-Installer",
+   "subtitle": "On-device IPA installer",
+   "icon": "store/icons/21.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "1.0.4.0",
+     "date": "",
+     "downloadURL": "https://github.com/snowfrz/App-Installer/releases/download/1.0.4.0/App.Installer.ipa",
+     "size": 309794,
+     "minOSVersion": "9.0",
+     "fileName": "App.Installer.ipa"
+    }
+   ]
+  },
+  {
+   "number": 22,
+   "name": "Apps2Samsung",
+   "bundleIdentifier": "nl.madebypatrick.apps2samsung",
+   "developerName": "Apps2Samsung",
+   "repo": "Apps2Samsung/Apps2Samsung",
+   "subtitle": "One-click app installer for Samsung TVs, projectors and smart monitors (Tizen) -Jellyfin, Moonlight, and the w",
+   "icon": "store/icons/22.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "3.3.1",
+     "date": "",
+     "downloadURL": "https://github.com/Apps2Samsung/Apps2Samsung/releases/download/v3.3.1/Apps2Samsung-v3.3.1-ios-unsigned.ipa",
+     "size": 44584719,
+     "minOSVersion": "15.0",
+     "fileName": "Apps2Samsung-v3.3.1-ios-unsigned.ipa"
+    }
+   ]
+  },
+  {
+   "number": 23,
+   "name": "LiveContainer",
+   "bundleIdentifier": "com.kdt.livecontainer",
+   "developerName": "NRG-Wardog",
+   "repo": "NRG-Wardog/sidestore-auto-refresh",
+   "subtitle": "LiveContainer + embedded SideStore with native auto-refresh, official LocalDevVPN/CoreDevice transport, and gu",
+   "icon": "store/icons/23.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "3.8.11",
+     "date": "",
+     "downloadURL": "https://github.com/NRG-Wardog/sidestore-auto-refresh/releases/download/v6.0.1/LiveContainer-SideStore-v6.0.1.ipa",
+     "size": 24409600,
+     "minOSVersion": "15.0",
+     "fileName": "LiveContainer-SideStore-v6.0.1.ipa"
+    }
+   ]
+  },
+  {
+   "number": 24,
+   "name": "PPSSPP",
+   "bundleIdentifier": "org.ppsspp.ppsspp",
+   "developerName": "hrydgard",
+   "repo": "hrydgard/ppsspp",
+   "subtitle": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discor",
+   "icon": "store/icons/24.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "1.20.4",
+     "date": "",
+     "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.4/PPSSPP-iOS-v1.20.4.ipa",
+     "size": 31124277,
+     "minOSVersion": "11.0",
+     "fileName": "PPSSPP-iOS-v1.20.4.ipa"
+    }
+   ]
+  },
+  {
+   "number": 25,
+   "name": "UTM",
+   "bundleIdentifier": "com.utmapp.UTM",
+   "developerName": "utmapp",
+   "repo": "utmapp/UTM",
+   "subtitle": "",
+   "icon": "store/icons/25.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "5.0.9",
+     "date": "",
+     "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-HV.ipa",
+     "size": 150730267,
+     "minOSVersion": "15.0",
+     "fileName": "UTM-HV.ipa"
+    }
+   ]
+  },
+  {
+   "number": 26,
+   "name": "iTorrent",
+   "bundleIdentifier": "com.xitrix.iTorrent2",
+   "developerName": "XITRIX",
+   "repo": "XITRIX/iTorrent",
+   "subtitle": "",
+   "icon": "store/icons/26.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "2.2.0",
+     "date": "",
+     "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.2.0-1/iTorrent.ipa",
+     "size": 24288935,
+     "minOSVersion": "16.0",
+     "fileName": "iTorrent.ipa"
+    }
+   ]
+  },
+  {
+   "number": 27,
+   "name": "SideStore",
+   "bundleIdentifier": "com.SideStore.SideStore",
+   "developerName": "SideStore",
+   "repo": "SideStore/SideStore",
+   "subtitle": "",
+   "icon": "store/icons/27.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "0.7.0-20260911.328+6032424a",
+     "date": "",
+     "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.7.0-alpha/SideStore.ipa",
+     "size": 27770821,
+     "minOSVersion": "15.0",
+     "fileName": "SideStore.ipa"
+    }
+   ]
+  },
+  {
+   "number": 28,
+   "name": "Yattee",
+   "bundleIdentifier": "stream.yattee.app",
+   "developerName": "yattee",
+   "repo": "yattee/yattee",
+   "subtitle": "",
+   "icon": "store/icons/28.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "1.5.1",
+     "date": "",
+     "downloadURL": "https://github.com/yattee/yattee/releases/download/v1.5.1/Yattee-1.5.1-iOS.ipa",
+     "size": 20792685,
+     "minOSVersion": "14.0",
+     "fileName": "Yattee-1.5.1-iOS.ipa"
+    }
+   ]
+  },
+  {
+   "number": 29,
+   "name": "MangaBaka iOS",
+   "bundleIdentifier": "io.github.brainer00.mangabaka-ios",
+   "developerName": "Brainer-00",
+   "repo": "Brainer-00/MangaBaka-IOS",
+   "subtitle": "Independently maintained open-source iOS app for the MangaBaka tracking platform.",
+   "icon": "store/icons/29.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "date": "",
+     "downloadURL": "https://github.com/Brainer-00/MangaBaka-IOS/releases/download/v1.0.0/MangaBaka-iOS-v1.0.0-unsigned.ipa",
+     "size": 13298228,
+     "minOSVersion": "15.0",
+     "fileName": "MangaBaka-iOS-v1.0.0-unsigned.ipa"
+    }
+   ]
+  },
+  {
+   "number": 30,
+   "name": "Paper Comic",
+   "bundleIdentifier": "de.wiredframe.comicreader",
+   "developerName": "Wiredframe",
+   "repo": "Wiredframe/paper-comic-reader",
+   "subtitle": "Paper Comic Reader — a focused iOS comic reader",
+   "icon": "store/icons/30.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "1.4.5",
+     "date": "",
+     "downloadURL": "https://github.com/Wiredframe/paper-comic-reader/releases/download/v1.4.5/PaperComicReader-1.4.5.ipa",
+     "size": 6612788,
+     "minOSVersion": "26.0",
+     "fileName": "PaperComicReader-1.4.5.ipa"
+    }
+   ]
+  },
+  {
+   "number": 31,
+   "name": "LiveContainer",
+   "bundleIdentifier": "com.kdt.livecontainer",
+   "developerName": "nquangdungg",
+   "repo": "nquangdungg/LiveContainer-Extended",
+   "subtitle": "An extended implementation of LiveContainer",
+   "icon": "store/icons/31.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "5.0.1",
+     "date": "",
+     "downloadURL": "https://github.com/nquangdungg/LiveContainer-Extended/releases/download/v5.0.1/LiveContainer+SideStore.ipa",
+     "size": 29281294,
+     "minOSVersion": "15.0",
+     "fileName": "LiveContainer+SideStore.ipa"
+    }
+   ]
+  },
+  {
+   "number": 32,
+   "name": "HuaSideload",
+   "bundleIdentifier": "com.example.huasideload",
+   "developerName": "burak4arslan",
+   "repo": "burak4arslan/huawei-watch-sideload-ios",
+   "subtitle": "Install custom watch faces, your own apps and music on Huawei watches from an iPhone. No Android phone needed.",
+   "icon": "store/icons/32.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "1.2",
+     "date": "",
+     "downloadURL": "https://github.com/burak4arslan/huawei-watch-sideload-ios/releases/download/v1.2/HuaSideload-1.2.ipa",
+     "size": 2176615,
+     "minOSVersion": "17.0",
+     "fileName": "HuaSideload-1.2.ipa"
+    }
+   ]
+  },
+  {
+   "number": 33,
+   "name": "Wander",
+   "bundleIdentifier": "com.stik.stikdebug",
+   "developerName": "faisal-nabulsi",
+   "repo": "faisal-nabulsi/Wander",
+   "subtitle": "📍 Wander — open-source iPhone location spoofer. Teleport, joystick-walk & routes, no jailbreak. Free plan; Pro",
+   "icon": "store/icons/33.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "1.0",
+     "date": "",
+     "downloadURL": "https://github.com/faisal-nabulsi/Wander/releases/download/v1.0/Wander.ipa",
+     "size": 22200948,
+     "minOSVersion": "17.4",
+     "fileName": "Wander.ipa"
+    }
+   ]
+  },
+  {
+   "number": 34,
+   "name": "FileManager",
+   "bundleIdentifier": "com.xsxs18.FileManager",
+   "developerName": "xsxs18-dev",
+   "repo": "xsxs18-dev/FileManager",
+   "subtitle": "Local iOS file manager (sideload): PDF creation & real password protection, AES-256 encrypted ZIP, Share Sheet",
+   "icon": "store/icons/34.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "1.3.3",
+     "date": "",
+     "downloadURL": "https://github.com/xsxs18-dev/FileManager/releases/download/build-27/FileManager-unsigned.ipa",
+     "size": 2879453,
+     "minOSVersion": "18.0",
+     "fileName": "FileManager-unsigned.ipa"
+    }
+   ]
+  },
+  {
+   "number": 35,
+   "name": "Fusion",
+   "bundleIdentifier": "dev.fusionapp.Fusion",
+   "developerName": "yodaluca23",
+   "repo": "yodaluca23/Fusion-AltStore",
+   "subtitle": "",
+   "icon": "",
+   "category": "other",
+   "versions": [
+    {
+     "version": "1.2026.192",
+     "date": "",
+     "downloadURL": "https://github.com/yodaluca23/Fusion-AltStore/releases/download/1.2026.192/Fusion-tvos-unsigned.ipa",
+     "size": 26606040,
+     "minOSVersion": "26.0",
+     "fileName": "Fusion-tvos-unsigned.ipa"
+    }
+   ]
+  },
+  {
+   "number": 36,
+   "name": "Tether",
+   "bundleIdentifier": "com.vsvirskyi.phoneshare",
+   "developerName": "viktor-svirsky",
+   "repo": "viktor-svirsky/tether",
+   "subtitle": "Use your iPhone data on any device: Windows, Mac, Linux, Android, iPad or a travel router. Over WireGuard, as ",
+   "icon": "store/icons/36.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "1.12.0",
+     "date": "",
+     "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.12.0/Tether.ipa",
+     "size": 4729722,
+     "minOSVersion": "17.0",
+     "fileName": "Tether.ipa"
+    }
+   ]
+  },
+  {
+   "number": 37,
+   "name": "RuneMobile",
+   "bundleIdentifier": "dev.audaro.runemobile",
+   "developerName": "audaro",
+   "repo": "audaro/RuneMobile",
+   "subtitle": "Unofficial native iOS and Android client that runs real RuneLite — the full, unmodified plugin ecosystem — on ",
+   "icon": "store/icons/37.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "0.10.2",
+     "date": "",
+     "downloadURL": "https://github.com/audaro/RuneMobile/releases/download/v0.10.2/RuneMobile-0.10.2.ipa",
+     "size": 132423579,
+     "minOSVersion": "17.0",
+     "fileName": "RuneMobile-0.10.2.ipa"
+    }
+   ]
+  },
+  {
+   "number": 38,
+   "name": "MuffinEMU 11.8",
+   "bundleIdentifier": "com.void.muffinemu",
+   "developerName": "MuffinEMU",
+   "repo": "MuffinEMU/Muffin-EMU",
+   "subtitle": "MuffinEMU: Wii U emulator for iPhone and iPad, based on Cemu. Free and open source, with a Metal renderer and ",
+   "icon": "store/icons/38.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "11.8",
+     "date": "",
+     "downloadURL": "https://github.com/MuffinEMU/Muffin-EMU/releases/download/v11.8/MuffinEMU-fakesigned.ipa",
+     "size": 133502712,
+     "minOSVersion": "15.0",
+     "fileName": "MuffinEMU-fakesigned.ipa"
+    }
+   ]
+  },
+  {
+   "number": 40,
+   "name": "Crest",
+   "bundleIdentifier": "com.johndie.crest",
+   "developerName": "Jond-ie",
+   "repo": "Jond-ie/crest",
+   "subtitle": "Crest: a hi-fi offline music player for iPhone (FLAC, DSD, Opus… at their own sample rate). Releases: jailbrea",
+   "icon": "store/icons/40.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "1.1.1",
+     "date": "",
+     "downloadURL": "https://github.com/Jond-ie/crest/releases/download/v1.1.1/Crest_1.1.1-sideload.ipa",
+     "size": 5013275,
+     "minOSVersion": "15.0",
+     "fileName": "Crest_1.1.1-sideload.ipa"
+    }
+   ]
+  },
+  {
+   "number": 41,
+   "name": "Strmify",
+   "bundleIdentifier": "com.vijayyuvi.strmify",
+   "developerName": "vjdev1212",
+   "repo": "vjdev1212/strmify",
+   "subtitle": "Strmify is your streaming companion for discovering and streaming movies and TV shows through various add-on s",
+   "icon": "store/icons/41.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "1.17.0",
+     "date": "",
+     "downloadURL": "https://github.com/vjdev1212/strmify/releases/download/v1.17.0/Strmify_v1.17.0.ipa",
+     "size": 27216130,
+     "minOSVersion": "16.4",
+     "fileName": "Strmify_v1.17.0.ipa"
+    }
+   ]
+  },
+  {
+   "number": 42,
+   "name": "EmuPC",
+   "bundleIdentifier": "io.github.emupc.EmuPC",
+   "developerName": "yabdelsa2862-lab",
+   "repo": "yabdelsa2862-lab/EmuPC",
+   "subtitle": "EmuPC: PC emulator for iPhone & iPad. Play Windows games from Steam, GOG and Epic on iOS, no jailbreak (Wine +",
+   "icon": "store/icons/42.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "1.5",
+     "date": "",
+     "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v1.5/EmuPC-1.5.ipa",
+     "size": 179890624,
+     "minOSVersion": "17.0",
+     "fileName": "EmuPC-1.5.ipa"
+    }
+   ]
+  },
+  {
+   "number": 43,
+   "name": "CoolerHermes",
+   "bundleIdentifier": "com.coolerwave.coolerhermes",
+   "developerName": "Coolerwave",
+   "repo": "Coolerwave/CoolerHermes",
+   "subtitle": "Hermès & Ultra watch faces on any Apple Watch. Works with a free Apple ID: no paid developer account, no jailb",
+   "icon": "store/icons/43.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "2.2.1",
+     "date": "",
+     "downloadURL": "https://github.com/Coolerwave/CoolerHermes/releases/download/v1.0.1/CoolerHermes-v1.0.1-unsigned.ipa",
+     "size": 5161631,
+     "minOSVersion": "26.0",
+     "fileName": "CoolerHermes-v1.0.1-unsigned.ipa"
+    }
+   ]
+  },
+  {
+   "number": 44,
+   "name": "Blazify",
+   "bundleIdentifier": "com.rajendra.blazifyplayer",
+   "developerName": "rajendra7169",
+   "repo": "rajendra7169/blazify-ios",
+   "subtitle": "Blazify for iPhone. A free, open-source music player in SwiftUI: streaming, local music, synced lyrics, equali",
+   "icon": "store/icons/44.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "0.5.0",
+     "date": "",
+     "downloadURL": "https://github.com/rajendra7169/blazify-ios/releases/download/v0.5.0/Blazify.ipa",
+     "size": 6314091,
+     "minOSVersion": "17.0",
+     "fileName": "Blazify.ipa"
+    }
+   ]
+  },
+  {
+   "number": 45,
+   "name": "DeviceToolbox",
+   "bundleIdentifier": "com.apple.mobile.MobileHouseArrest",
+   "developerName": "93857536-pixel",
+   "repo": "93857536-pixel/DeviceToolbox",
+   "subtitle": "iOS 侧载特权工具箱:内核逃逸/系统容器/整机文件/壁纸/AI强开/型号伪装/操作日志(可手动上传,不收集个人数据) | 未签名 IPA | 企业签侧载安装 | Swift 6 + SwiftUI + GPLv3",
+   "icon": "store/icons/45.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "1.0.8",
+     "date": "",
+     "downloadURL": "https://github.com/93857536-pixel/DeviceToolbox/releases/download/v1.0.8/DeviceToolbox-unsigned.ipa",
+     "size": 1694965,
+     "minOSVersion": "17.0",
+     "fileName": "DeviceToolbox-unsigned.ipa"
+    }
+   ]
+  },
+  {
+   "number": 46,
+   "name": "SignOs",
+   "bundleIdentifier": "com.signos.app",
+   "developerName": "ihateios",
+   "repo": "ihateios/SignOs",
+   "subtitle": "The on-device signing store. App Store-style automatic updates, background signing, app cloning. Made By @ihat",
+   "icon": "store/icons/46.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "date": "",
+     "downloadURL": "https://github.com/ihateios/SignOs/releases/download/v1.0.0/SignOs.ipa",
+     "size": 14699907,
+     "minOSVersion": "16.0",
+     "fileName": "SignOs.ipa"
+    }
+   ]
+  },
+  {
+   "number": 47,
+   "name": "∞Sideload",
+   "bundleIdentifier": "com.hongson117.sicontainer",
+   "developerName": "hongson117",
+   "repo": "hongson117/InfinitySideload-releases",
+   "subtitle": "Official ∞Sideload IPA releases, Windows & macOS USB installers, and update feed; application source is privat",
+   "icon": "store/icons/47.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "0.1.0",
+     "date": "",
+     "downloadURL": "https://github.com/hongson117/InfinitySideload-releases/releases/download/v0.1.0-b1074/Sideload.ipa",
+     "size": 19054754,
+     "minOSVersion": "17.0",
+     "fileName": "Sideload.ipa"
+    }
+   ]
+  },
+  {
+   "number": 48,
+   "name": "Tap Tap Phoenix",
+   "bundleIdentifier": "com.chriscohran.taptapphoenix",
+   "developerName": "tapphoenix",
+   "repo": "tapphoenix/taptapphoenix",
+   "subtitle": "Tap Tap Revenge remake compatible with AltStore for iOS",
+   "icon": "store/icons/48.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "date": "",
+     "downloadURL": "https://github.com/tapphoenix/taptapphoenix/releases/download/v1.00/TapTapPhoenix_1.00.ipa",
+     "size": 329291393,
+     "minOSVersion": "9.0",
+     "fileName": "TapTapPhoenix_1.00.ipa"
+    }
+   ]
+  },
+  {
+   "number": 49,
+   "name": "MOTO-HUB",
+   "bundleIdentifier": "io.motohub.ios",
+   "developerName": "vincenzobpt",
+   "repo": "vincenzobpt/MOTO-HUB-IOS-releases",
+   "subtitle": "Pre-built IPA releases for MOTO-HUB on iOS, and the AltStore source. Multi-brand motorcycle dashboard projecti",
+   "icon": "store/icons/49.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "1.37.7",
+     "date": "",
+     "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.37.7/MOTO-HUB-iOS.ipa",
+     "size": 8674581,
+     "minOSVersion": "17.0",
+     "fileName": "MOTO-HUB-iOS.ipa"
+    }
+   ]
+  },
+  {
+   "number": 50,
+   "name": "Bluebox",
+   "bundleIdentifier": "app.bluebox.Bluebox",
+   "developerName": "BCYAYAY14",
+   "repo": "BCYAYAY14/bluebox",
+   "subtitle": "Bluebox: a free, open-source movie and TV app for iPhone, iPad and Mac. Add it to AltStore or FlareStore, or d",
+   "icon": "store/icons/50.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "1.2.8",
+     "date": "",
+     "downloadURL": "https://github.com/BCYAYAY14/bluebox/releases/download/ipa-1.2.8/Bluebox-1.2.8.ipa",
+     "size": 39776272,
+     "minOSVersion": "18.0",
+     "fileName": "Bluebox-1.2.8.ipa"
+    }
+   ]
+  },
+  {
+   "number": 51,
+   "name": "FlowDownload",
+   "bundleIdentifier": "com.example.FlowDownload",
+   "developerName": "Muhammad-Favel",
+   "repo": "Muhammad-Favel/FlowDownload-Releases",
+   "subtitle": "Bond Wi-Fi and Cellular into one download stream on iOS & Android — native libtorrent, USB-C export, and SHA-2",
+   "icon": "store/icons/51.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "date": "",
+     "downloadURL": "https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v1.0.0/FlowDownload-v1.0.0.ipa",
+     "size": 12626612,
+     "minOSVersion": "17.0",
+     "fileName": "FlowDownload-v1.0.0.ipa"
+    }
+   ]
+  },
+  {
+   "number": 52,
+   "name": "Asabunko",
+   "bundleIdentifier": "io.github.stivengjekaj.asabunko",
+   "developerName": "Stiven-Gjekaj",
+   "repo": "Stiven-Gjekaj/Asabunko",
+   "subtitle": "A calm reader for manga, comics, light novels, and web novels, with OPDS, LNReader, Suwayomi, Aidoku, and Pape",
+   "icon": "store/icons/52.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "3.0.0",
+     "date": "",
+     "downloadURL": "https://github.com/Stiven-Gjekaj/Asabunko/releases/download/v3.0.0/Asabunko.ipa",
+     "size": 6096963,
+     "minOSVersion": "18.0",
+     "fileName": "Asabunko.ipa"
+    }
+   ]
+  },
+  {
+   "number": 53,
+   "name": "StikDebug",
+   "bundleIdentifier": "com.stik.stikdebug",
+   "developerName": "StikDebug",
+   "repo": "StikDebug/StikDebug",
+   "subtitle": "An on-device debugger/JIT enabler for iOS versions 17.4+, powered by idevice.",
+   "icon": "",
+   "category": "other",
+   "versions": [
+    {
+     "version": "3.2.2",
+     "date": "",
+     "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
+     "size": 16924687,
+     "minOSVersion": "17.4",
+     "fileName": "StikDebug-3.2.2.ipa"
+    }
+   ]
+  },
+  {
+   "number": 54,
+   "name": "Madeira",
+   "bundleIdentifier": "com.willfaust.madeora",
+   "developerName": "willfaust",
+   "repo": "willfaust/Madeira",
+   "subtitle": "Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT",
+   "icon": "store/icons/54.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "0.2.0",
+     "date": "",
+     "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.2.0/Madeira-0.2.0.ipa",
+     "size": 186400561,
+     "minOSVersion": "18.0",
+     "fileName": "Madeira-0.2.0.ipa"
+    }
+   ]
+  },
+  {
+   "number": 55,
+   "name": "PojavLauncher",
+   "bundleIdentifier": "net.kdt.pojavlauncher",
+   "developerName": "PojavLauncherTeam",
+   "repo": "PojavLauncherTeam/PojavLauncher_iOS",
+   "subtitle": "A Minecraft: Java Edition Launcher for Android and iOS based on Boardwalk. Succeeded by https://github.com/Ang",
+   "icon": "store/icons/55.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "2.2",
+     "date": "",
+     "downloadURL": "https://github.com/PojavLauncherTeam/PojavLauncher_iOS/releases/download/v2.2/net.kdt.pojavlauncher-2.2-ios.ipa",
+     "size": 108175347,
+     "minOSVersion": "12.2",
+     "fileName": "net.kdt.pojavlauncher-2.2-ios.ipa"
+    }
+   ]
+  },
+  {
+   "number": 56,
+   "name": "Breeze",
+   "bundleIdentifier": "com.zephyr.breeze",
+   "developerName": "breeze-project-org",
+   "repo": "breeze-project-org/Breeze",
+   "subtitle": "使用flutter构建的漫画阅读器，通过插件提供漫画支持。",
+   "icon": "store/icons/56.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "3.1.0",
+     "date": "",
+     "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.0/Breeze-iOS-v3.1.0.ipa",
+     "size": 27861953,
+     "minOSVersion": "15.0",
+     "fileName": "Breeze-iOS-v3.1.0.ipa"
+    }
+   ]
+  },
+  {
+   "number": 57,
+   "name": "Andarium",
+   "bundleIdentifier": "com.imxieyi.andarium",
+   "developerName": "imxieyi",
+   "repo": "imxieyi/Kernarium",
+   "subtitle": "Run real Linux kernel natively on iOS",
+   "icon": "",
+   "category": "other",
+   "versions": [
+    {
+     "version": "1.1",
+     "date": "",
+     "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.1/Andarium-1.1-16.ipa",
+     "size": 1248669708,
+     "minOSVersion": "26.0",
+     "fileName": "Andarium-1.1-16.ipa"
+    }
+   ]
+  },
+  {
+   "number": 58,
+   "name": "Fallout",
+   "bundleIdentifier": "com.alexbatalov.fallout-ce",
+   "developerName": "alexbatalov",
+   "repo": "alexbatalov/fallout1-ce",
+   "subtitle": "Fallout for modern operating systems",
+   "icon": "store/icons/58.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "date": "",
+     "downloadURL": "https://github.com/alexbatalov/fallout1-ce/releases/download/v1.1.0/fallout-ce-ios.ipa",
+     "size": 7352921,
+     "minOSVersion": "11.0",
+     "fileName": "fallout-ce-ios.ipa"
+    }
+   ]
+  },
+  {
+   "number": 59,
+   "name": "Fallout 2",
+   "bundleIdentifier": "com.alexbatalov.fallout2-ce",
+   "developerName": "alexbatalov",
+   "repo": "alexbatalov/fallout2-ce",
+   "subtitle": "Fallout 2 for modern operating systems",
+   "icon": "store/icons/59.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "1.3.0",
+     "date": "",
+     "downloadURL": "https://github.com/alexbatalov/fallout2-ce/releases/download/v1.3.0/fallout2-ce-ios.ipa",
+     "size": 6668563,
+     "minOSVersion": "11.0",
+     "fileName": "fallout2-ce-ios.ipa"
+    }
+   ]
+  },
+  {
+   "number": 60,
+   "name": "Table Habit",
+   "bundleIdentifier": "io.github.friesi23.mhabit",
+   "developerName": "FriesI23",
+   "repo": "FriesI23/mhabit",
+   "subtitle": "Open-source Flutter habit tracker with smart scoring, WebDAV sync, local-first storage, privacy-focused design",
+   "icon": "store/icons/60.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "1.27.24",
+     "date": "",
+     "downloadURL": "https://github.com/FriesI23/mhabit/releases/download/v1.27.24+213/mhabit-unsigned.ipa",
+     "size": 17635302,
+     "minOSVersion": "15.0",
+     "fileName": "mhabit-unsigned.ipa"
+    }
+   ]
+  },
+  {
+   "number": 61,
+   "name": "WQ Files",
+   "bundleIdentifier": "cz.kolbi.wqfiles",
+   "developerName": "kolbicz",
+   "repo": "kolbicz/WQFiles",
+   "subtitle": "File browser, app data manager and cache cleaner for iOS 26 and 27 (worse_query, no jailbreak)",
+   "icon": "store/icons/61.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "0.9.30",
+     "date": "",
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.30/WQFiles.ipa",
+     "size": 2268148,
+     "minOSVersion": "26.0",
+     "fileName": "WQFiles.ipa"
+    }
+   ]
+  },
+  {
+   "number": 62,
+   "name": "Jitterbug",
+   "bundleIdentifier": "com.osy86.Jitterbug",
+   "developerName": "osy",
+   "repo": "osy/Jitterbug",
+   "subtitle": "Launch JIT enabled iOS app with a second iOS device",
+   "icon": "store/icons/62.png",
+   "category": "other",
+   "versions": [
+    {
+     "version": "1.3.1",
+     "date": "",
+     "downloadURL": "https://github.com/osy/Jitterbug/releases/download/v1.3.1/Jitterbug.ipa",
+     "size": 23012478,
+     "minOSVersion": "14.0",
+     "fileName": "Jitterbug.ipa"
+    }
+   ]
+  }
+ ]
+}

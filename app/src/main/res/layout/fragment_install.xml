@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="20dp"
+        android:paddingTop="24dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SIDEDROID"
+            android:textAppearance="@style/Kicker" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="安装"
+            android:textAppearance="@style/PageTitle" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="用你的 Apple ID 在本地签名，再把包交给 iPhone。"
+            android:textAppearance="@style/CardBody" />
+
+        <!-- Apple ID -->
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Apple ID"
+                    android:textAppearance="@style/CardTitle" />
+
+                <TextView
+                    android:id="@+id/accountStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="未登录"
+                    android:textAppearance="@style/CardBody" />
+
+                <TextView
+                    android:id="@+id/ticketStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:textAppearance="@style/CardBody" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/signInButton"
+                    style="@style/PrimaryButton"
+                    android:layout_marginTop="14dp"
+                    android:text="登录 / 续用票据" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/forgetTicketButton"
+                    style="@style/SecondaryButton"
+                    android:layout_marginTop="8dp"
+                    android:text="清除本地票据（下次要验证码）" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- anisette -->
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="签名服务器"
+                    android:textAppearance="@style/CardTitle" />
+
+                <TextView
+                    android:id="@+id/serverStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:textAppearance="@style/CardBody" />
+
+                <Spinner
+                    android:id="@+id/serverSpinner"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="10dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="自动会记住上次成功的服务器。换服务器等于换身份，票据作废、要重新收一次验证码，所以只在自动全部失败时才手动换。"
+                    android:textAppearance="@style/CardBody" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- IPA -->
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="安装包"
+                    android:textAppearance="@style/CardTitle" />
+
+                <TextView
+                    android:id="@+id/ipaStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="还没有选择 .ipa"
+                    android:textAppearance="@style/CardBody" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/pickIpaButton"
+                    style="@style/SecondaryButton"
+                    android:layout_marginTop="12dp"
+                    android:text="选择 .ipa" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/signButton"
+                    style="@style/PrimaryButton"
+                    android:layout_marginTop="10dp"
+                    android:text="签名并安装" />
+
+                <TextView
+                    android:id="@+id/installResult"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:textSize="13sp"
+                    android:textColor="@color/text_secondary" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- transport -->
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="传输（iPhone 侧）"
+                    android:textAppearance="@style/CardTitle" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Wi-Fi 直连走 RSD 隧道；USB 需要手机上有 usbmuxd（127.0.0.1:27015）。两条路都要一份 RPPairing 文件。"
+                    android:textAppearance="@style/CardBody" />
+
+                <Spinner
+                    android:id="@+id/transportSpinner"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp" />
+
+                <EditText
+                    android:id="@+id/ipField"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:hint="iPhone 的 Wi-Fi IP"
+                    android:inputType="text"
+                    android:textColorHint="#6E6E76"
+                    android:textColor="@color/text_primary" />
+
+                <EditText
+                    android:id="@+id/portField"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="RPPairing 端口（留 0 则自动扫描）"
+                    android:inputType="number"
+                    android:textColorHint="#6E6E76"
+                    android:textColor="@color/text_primary" />
+
+                <TextView
+                    android:id="@+id/pairingStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:textAppearance="@style/CardBody" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/discoverButton"
+                    style="@style/SecondaryButton"
+                    android:layout_marginTop="10dp"
+                    android:text="在 Wi-Fi 中搜索 iPhone" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/probeButton"
+                    style="@style/SecondaryButton"
+                    android:layout_marginTop="10dp"
+                    android:text="探测端口 / 列出 USB 设备" />
+
+                <TextView
+                    android:id="@+id/transportStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textSize="13sp"
+                    android:textColor="@color/text_secondary" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- advanced -->
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="高级"
+                    android:textAppearance="@style/CardTitle" />
+
+                <EditText
+                    android:id="@+id/udidField"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:hint="设备 UDID（留空跳过注册）"
+                    android:textColorHint="#6E6E76"
+                    android:textColor="@color/text_primary" />
+
+                <EditText
+                    android:id="@+id/memoryField"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="内存限制 0 / 1 / 2"
+                    android:inputType="number"
+                    android:text="2"
+                    android:textColorHint="#6E6E76"
+                    android:textColor="@color/text_primary" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/signOnlyButton"
+                    style="@style/SecondaryButton"
+                    android:layout_marginTop="8dp"
+                    android:text="只签名，不安装" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- log preview -->
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="日志"
+                    android:textAppearance="@style/CardTitle" />
+
+                <TextView
+                    android:id="@+id/logPreview"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:fontFamily="monospace"
+                    android:maxLines="6"
+                    android:textSize="11sp"
+                    android:textColor="@color/text_secondary" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/openLogButton"
+                    style="@style/SecondaryButton"
+                    android:layout_marginTop="8dp"
+                    android:text="查看完整日志" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

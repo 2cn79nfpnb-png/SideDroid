@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_install"
+        android:icon="@android:drawable/ic_menu_save"
+        android:title="安装" />
+    <item
+        android:id="@+id/nav_store"
+        android:icon="@android:drawable/ic_menu_gallery"
+        android:title="商店" />
+    <item
+        android:id="@+id/nav_tools"
+        android:icon="@android:drawable/ic_menu_manage"
+        android:title="工具" />
+    <item
+        android:id="@+id/nav_about"
+        android:icon="@android:drawable/ic_menu_info_details"
+        android:title="关于" />
+</menu>
