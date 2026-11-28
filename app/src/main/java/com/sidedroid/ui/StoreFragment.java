@@ -152,7 +152,7 @@ public class StoreFragment extends Fragment {
                 } else {
                     setStatus(app.name + " · 下载完成，开始签名");
                 }
-            });
+            }, app.size);
             LogStore.append("[store] downloaded " + ipa.getAbsolutePath());
             return Installer.run(ipa, app.bundleId, msg -> setStatus(app.name + " · " + msg));
         }, (ok, obj) -> {

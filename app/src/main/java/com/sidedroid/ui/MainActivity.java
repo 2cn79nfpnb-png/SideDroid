@@ -37,29 +37,6 @@ public class MainActivity extends AppCompatActivity implements TwoFactor.Ui, Tea
         });
         nav.setSelectedItemId(R.id.nav_install);
         showCrashIfAny();
-        showCrashReportIfAny();
-    }
-
-    /** A crash on a phone with no adb is otherwise invisible; surface the last one. */
-    private void showCrashReportIfAny() {
-        java.io.File file = new java.io.File(getFilesDir(), "crash.log");
-        if (!file.exists()) return;
-        String text;
-        try {
-            text = new String(java.nio.file.Files.readAllBytes(file.toPath()));
-        } catch (Exception e) {
-            return;
-        }
-        new AlertDialog.Builder(this)
-                .setTitle("上次崩了")
-                .setMessage(text.length() > 4000 ? text.substring(0, 4000) : text)
-                .setPositiveButton("复制", (d, w) -> {
-                    android.content.ClipboardManager cm =
-                            (android.content.ClipboardManager) getSystemService(CLIPBOARD_SERVICE);
-                    cm.setPrimaryClip(android.content.ClipData.newPlainText("crash", text));
-                })
-                .setNegativeButton("删掉", (d, w) -> file.delete())
-                .show();
     }
 
     /** A crash on the last run leaves files/crash.log; surface it instead of hiding it. */

@@ -23,10 +23,12 @@ public final class Downloader {
     }
 
     /** Blocking; call from the worker thread. Returns the finished file. */
-    public static File download(String url, File target, Progress progress) throws Exception {
+    public static File download(String url, File target, Progress progress, long expectedSize) throws Exception {
         if (target.exists() && target.length() > 0) {
-            if (progress != null) progress.onProgress(100, target.length(), target.length());
-            return target;
+            if (expectedSize <= 0 || target.length() == expectedSize) {
+                if (progress != null) progress.onProgress(100, target.length(), expectedSize > 0 ? expectedSize : target.length());
+                return target;
+            }
         }
         File part = new File(target.getAbsolutePath() + ".part");
         HttpURLConnection conn = (HttpURLConnection) new URL(url).openConnection();
@@ -39,8 +41,12 @@ public final class Downloader {
             if (code / 100 != 2) throw new java.io.IOException("HTTP " + code);
             long total = conn.getContentLengthLong();
             File parent = part.getParentFile();
-            if (parent != null) //noinspection ResultOfMethodCallIgnored
+            if (parent != null) {
                 parent.mkdirs();
+                if (!parent.isDirectory()) {
+                    throw new java.io.IOException("无法创建目录：" + parent.getAbsolutePath());
+                }
+            }
             long done = 0L;
             int lastPercent = -1;
             try (InputStream in = conn.getInputStream();
@@ -59,8 +65,15 @@ public final class Downloader {
                     }
                 }
             }
+            if (total > 0 && done != total) {
+                part.delete();
+                throw new java.io.IOException("incomplete");
+            }
             if (!part.renameTo(target)) throw new java.io.IOException("落盘失败");
             return target;
+        } catch (Exception e) {
+            part.delete();
+            throw e;
         } finally {
             conn.disconnect();
         }

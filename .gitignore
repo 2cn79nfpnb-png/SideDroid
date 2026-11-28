@@ -1,17 +1,8 @@
-# build output
-app/build/
-app/.cxx/
-build/
 .gradle/
+build/
+app/.cxx/
+app/build/
 local.properties
-*.apk
-*.iml
-.idea/
-
-# rust
 rust-core/target/
-target/
-
-# logs
-build-log*.txt
-rust-build*.log
+*.log
+.idea/

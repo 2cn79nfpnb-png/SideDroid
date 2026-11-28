@@ -96,7 +96,17 @@ public final class Installer {
             if (arr == null || arr.length() == 0) {
                 return envelope(4, "没看到 USB 设备：先在本机起 usbmuxd 再插线", "").toString();
             }
-            JSONObject d = arr.optJSONObject(0);
+            JSONObject d = null;
+            for (int i = 0; i < arr.length(); i++) {
+                JSONObject candidate = arr.optJSONObject(i);
+                if (candidate != null) {
+                    d = candidate;
+                    break;
+                }
+            }
+            if (d == null) {
+                return envelope(4, "USB 设备列表全是 null", "").toString();
+            }
             return Native.installUsb(d.optString("udid", ""), d.optInt("id", -1), appPath, bundle);
         }
 

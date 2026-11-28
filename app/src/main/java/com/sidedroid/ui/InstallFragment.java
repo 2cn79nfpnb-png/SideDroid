@@ -41,6 +41,7 @@ import java.util.List;
 /** The Install tab: account, anisette server, IPA, and the run's output. */
 public class InstallFragment extends Fragment {
     private static final int PICK_IPA = 1001;
+    private static final String KEY_IPA_PATH = "ipa_path";
 
     private TextView accountStatus;
     private TextView ticketStatus;
@@ -102,7 +103,27 @@ public class InstallFragment extends Fragment {
         refresh();
         LogStore.addListener(logListener);
         refreshLog();
+
+        if (savedInstanceState != null) {
+            String path = savedInstanceState.getString(KEY_IPA_PATH);
+            if (path != null) {
+                File f = new File(path);
+                if (f.exists()) {
+                    ipaFile = f;
+                    ipaStatus.setText(f.getName() + " · " + (f.length() / 1024 / 1024) + " MB");
+                }
+            }
+        }
+
         return root;
+    }
+
+    @Override
+    public void onSaveInstanceState(@NonNull Bundle outState) {
+        super.onSaveInstanceState(outState);
+        if (ipaFile != null) {
+            outState.putString(KEY_IPA_PATH, ipaFile.getAbsolutePath());
+        }
     }
 
     @Override
